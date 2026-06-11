@@ -1,0 +1,6 @@
+{
+  "name": "半导体封测PDA智能维护系统",
+  "description": "严格复刻半导体产线PDA维修工作流与工业美学，集成扫码报修、步骤导引、AI助力及生产确认的闭环演示系统。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
